@@ -1,0 +1,1 @@
+* It was very convenient to work on your own issue-branch and make sure that it passed all the tests before pushing up to the master branch
