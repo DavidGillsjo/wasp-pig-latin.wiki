@@ -1,2 +1,2 @@
 * It was very convenient to work on your own issue-branch and make sure that it passed all the tests before pushing up to the master branch
-* Found many bugs while implementing new features, very convenient to add these as new issues
+* Found some new bugs while implementing new features, very convenient to add these as new issues
