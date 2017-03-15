@@ -1,1 +1,1 @@
-We do not yet consider the whole assignment complete because we still need to do a code review of the [https://github.com/hcarlsso/english2piglatin/commits/master](https://github.com/hcarlsso/english2piglatin/commits/master). Once this is done the assignment will be considered complete.
+We do not yet consider the whole assignment complete because we still need to do a code review of [https://github.com/hcarlsso/english2piglatin/commits/master](https://github.com/hcarlsso/english2piglatin/commits/master). Once this is done the assignment will be considered complete.
