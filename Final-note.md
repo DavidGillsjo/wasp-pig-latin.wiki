@@ -4,7 +4,7 @@ Code review of [https://github.com/hcarlsso/english2piglatin/commits/master](htt
 - However, the README does not state the dependencies (e.g. python installed) of the product
 - It worked as expected
 - It does not support special characters like "!?,", questionmark is already mentioned in issues.
-- The test failed (1 failure)
+- The unit test failed (1 failure)
 - It crashes when single consonant is followed by special character, for example "T!".
 
 Improvements on fork:
