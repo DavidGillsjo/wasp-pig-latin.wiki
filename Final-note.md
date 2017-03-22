@@ -11,3 +11,4 @@ Code review of [https://github.com/hcarlsso/english2piglatin/commits/master](htt
 Improvements on fork:
 - We updated the README.md file fixing a small typo.
 - Proposed a change to handle some special characters.
+- Fixed issue with single consonant followed by special character.
